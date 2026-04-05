@@ -1,0 +1,92 @@
+<mxfile host="app.diagrams.net" modified="2026-04-03T12:45:00.000Z" agent="Codex" version="24.7.17" type="device" compressed="false">
+  <diagram id="figure2" name="Figure 2">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="f2_title" value="Figure 2. Year-level action-oriented disclosure shares: realized AI deployment versus hype-oriented AI disclosure." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="20" width="1250" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f2_plot" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" parent="1" vertex="1">
+          <mxGeometry x="120" y="120" width="560" height="280" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f2_grid1" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#e6e6e6;" parent="1" vertex="1"><mxGeometry x="120" y="120" width="560" height="1" as="geometry"/></mxCell>
+        <mxCell id="f2_grid2" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#eeeeee;" parent="1" vertex="1"><mxGeometry x="120" y="160" width="560" height="1" as="geometry"/></mxCell>
+        <mxCell id="f2_grid3" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#eeeeee;" parent="1" vertex="1"><mxGeometry x="120" y="200" width="560" height="1" as="geometry"/></mxCell>
+        <mxCell id="f2_grid4" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#eeeeee;" parent="1" vertex="1"><mxGeometry x="120" y="240" width="560" height="1" as="geometry"/></mxCell>
+        <mxCell id="f2_grid5" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#eeeeee;" parent="1" vertex="1"><mxGeometry x="120" y="280" width="560" height="1" as="geometry"/></mxCell>
+        <mxCell id="f2_grid6" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#eeeeee;" parent="1" vertex="1"><mxGeometry x="120" y="320" width="560" height="1" as="geometry"/></mxCell>
+        <mxCell id="f2_grid7" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#eeeeee;" parent="1" vertex="1"><mxGeometry x="120" y="360" width="560" height="1" as="geometry"/></mxCell>
+        <mxCell id="f2_grid8" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;" parent="1" vertex="1"><mxGeometry x="120" y="400" width="560" height="2" as="geometry"/></mxCell>
+        <mxCell id="f2_yaxis" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#666666;strokeColor=#666666;" parent="1" vertex="1"><mxGeometry x="120" y="120" width="2" height="280" as="geometry"/></mxCell>
+
+        <mxCell id="f2_y55" value="55" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;" parent="1" vertex="1"><mxGeometry x="70" y="110" width="40" height="20" as="geometry"/></mxCell>
+        <mxCell id="f2_y50" value="50" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;" parent="1" vertex="1"><mxGeometry x="70" y="150" width="40" height="20" as="geometry"/></mxCell>
+        <mxCell id="f2_y45" value="45" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;" parent="1" vertex="1"><mxGeometry x="70" y="190" width="40" height="20" as="geometry"/></mxCell>
+        <mxCell id="f2_y40" value="40" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;" parent="1" vertex="1"><mxGeometry x="70" y="230" width="40" height="20" as="geometry"/></mxCell>
+        <mxCell id="f2_y35" value="35" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;" parent="1" vertex="1"><mxGeometry x="70" y="270" width="40" height="20" as="geometry"/></mxCell>
+        <mxCell id="f2_y30" value="30" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;" parent="1" vertex="1"><mxGeometry x="70" y="310" width="40" height="20" as="geometry"/></mxCell>
+        <mxCell id="f2_y25" value="25" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;" parent="1" vertex="1"><mxGeometry x="70" y="350" width="40" height="20" as="geometry"/></mxCell>
+        <mxCell id="f2_y20" value="20" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontSize=11;" parent="1" vertex="1"><mxGeometry x="70" y="390" width="40" height="20" as="geometry"/></mxCell>
+
+        <mxCell id="f2_x2020" value="2020" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=11;" parent="1" vertex="1"><mxGeometry x="125" y="410" width="50" height="20" as="geometry"/></mxCell>
+        <mxCell id="f2_x2021" value="2021" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=11;" parent="1" vertex="1"><mxGeometry x="250" y="410" width="50" height="20" as="geometry"/></mxCell>
+        <mxCell id="f2_x2022" value="2022" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=11;" parent="1" vertex="1"><mxGeometry x="375" y="410" width="50" height="20" as="geometry"/></mxCell>
+        <mxCell id="f2_x2023" value="2023" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=11;" parent="1" vertex="1"><mxGeometry x="500" y="410" width="50" height="20" as="geometry"/></mxCell>
+        <mxCell id="f2_x2024" value="2024" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=11;" parent="1" vertex="1"><mxGeometry x="625" y="410" width="50" height="20" as="geometry"/></mxCell>
+
+        <mxCell id="f2_xlabel" value="Year" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="445" width="120" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="f2_ylabel" value="Share within action-oriented AI disclosure (%)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;rotation=270;" parent="1" vertex="1">
+          <mxGeometry x="10" y="170" width="40" height="200" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f2_legend_box" value="" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cccccc;" parent="1" vertex="1">
+          <mxGeometry x="760" y="120" width="300" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="f2_leg_line1" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#2F6BFF;strokeColor=#2F6BFF;" parent="1" vertex="1">
+          <mxGeometry x="790" y="150" width="36" height="4" as="geometry"/>
+        </mxCell>
+        <mxCell id="f2_leg_txt1" value="AI_REAL_ACTIVE" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="840" y="140" width="180" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="f2_leg_line2" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=1;fillColor=#E67E22;strokeColor=#E67E22;" parent="1" vertex="1">
+          <mxGeometry x="790" y="190" width="36" height="4" as="geometry"/>
+        </mxCell>
+        <mxCell id="f2_leg_txt2" value="AI_HYPE_ACTIVE" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="840" y="180" width="180" height="24" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f2_note" value="REAL share overtakes HYPE share after 2020 and remains higher thereafter." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="760" y="270" width="330" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="f2_real_p1" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2F6BFF;strokeColor=#2F6BFF;" parent="1" vertex="1"><mxGeometry x="146" y="266" width="8" height="8" as="geometry"/></mxCell>
+        <mxCell id="f2_real_p2" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2F6BFF;strokeColor=#2F6BFF;" parent="1" vertex="1"><mxGeometry x="271" y="153" width="8" height="8" as="geometry"/></mxCell>
+        <mxCell id="f2_real_p3" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2F6BFF;strokeColor=#2F6BFF;" parent="1" vertex="1"><mxGeometry x="396" y="166" width="8" height="8" as="geometry"/></mxCell>
+        <mxCell id="f2_real_p4" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2F6BFF;strokeColor=#2F6BFF;" parent="1" vertex="1"><mxGeometry x="521" y="176" width="8" height="8" as="geometry"/></mxCell>
+        <mxCell id="f2_real_p5" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2F6BFF;strokeColor=#2F6BFF;" parent="1" vertex="1"><mxGeometry x="646" y="165" width="8" height="8" as="geometry"/></mxCell>
+
+        <mxCell id="f2_hype_p1" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E67E22;strokeColor=#E67E22;" parent="1" vertex="1"><mxGeometry x="146" y="249" width="8" height="8" as="geometry"/></mxCell>
+        <mxCell id="f2_hype_p2" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E67E22;strokeColor=#E67E22;" parent="1" vertex="1"><mxGeometry x="271" y="325" width="8" height="8" as="geometry"/></mxCell>
+        <mxCell id="f2_hype_p3" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E67E22;strokeColor=#E67E22;" parent="1" vertex="1"><mxGeometry x="396" y="306" width="8" height="8" as="geometry"/></mxCell>
+        <mxCell id="f2_hype_p4" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E67E22;strokeColor=#E67E22;" parent="1" vertex="1"><mxGeometry x="521" y="290" width="8" height="8" as="geometry"/></mxCell>
+        <mxCell id="f2_hype_p5" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E67E22;strokeColor=#E67E22;" parent="1" vertex="1"><mxGeometry x="646" y="288" width="8" height="8" as="geometry"/></mxCell>
+
+        <mxCell id="f2_real_e1" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=2.5;strokeColor=#2F6BFF;" parent="1" source="f2_real_p1" target="f2_real_p2" edge="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f2_real_e2" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=2.5;strokeColor=#2F6BFF;" parent="1" source="f2_real_p2" target="f2_real_p3" edge="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f2_real_e3" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=2.5;strokeColor=#2F6BFF;" parent="1" source="f2_real_p3" target="f2_real_p4" edge="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f2_real_e4" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=2.5;strokeColor=#2F6BFF;" parent="1" source="f2_real_p4" target="f2_real_p5" edge="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="f2_hype_e1" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=2.5;strokeColor=#E67E22;" parent="1" source="f2_hype_p1" target="f2_hype_p2" edge="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f2_hype_e2" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=2.5;strokeColor=#E67E22;" parent="1" source="f2_hype_p2" target="f2_hype_p3" edge="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f2_hype_e3" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=2.5;strokeColor=#E67E22;" parent="1" source="f2_hype_p3" target="f2_hype_p4" edge="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="f2_hype_e4" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=2.5;strokeColor=#E67E22;" parent="1" source="f2_hype_p4" target="f2_hype_p5" edge="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

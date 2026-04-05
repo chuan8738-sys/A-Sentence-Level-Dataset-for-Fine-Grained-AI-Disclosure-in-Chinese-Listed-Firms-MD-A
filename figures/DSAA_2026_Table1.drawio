@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net" modified="2026-04-03T12:00:00.000Z" agent="Codex" version="24.7.17" type="device" compressed="false">
+  <diagram id="table1" name="Table 1">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t1_title" value="Table 1. Five-way label schema, decision priority, and representative examples." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="20" width="1180" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="t1_h1" value="Label" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;align=center;verticalAlign=middle;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="20" y="60" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_h2" value="Operational meaning" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;align=center;verticalAlign=middle;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="140" y="60" width="260" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_h3" value="Boundary rule in annotation" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;align=center;verticalAlign=middle;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="400" y="60" width="360" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_h4" value="Representative example (English paraphrase)" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;align=center;verticalAlign=middle;fontSize=12;" parent="1" vertex="1">
+          <mxGeometry x="760" y="60" width="420" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="t1_r1c1" value="REAL" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;fontStyle=1;align=center;verticalAlign=middle;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="20" y="110" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r1c2" value="Reports realized AI deployment, product launch, or operational use" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="140" y="110" width="260" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r1c3" value="Use when the sentence clearly states that an AI system, product, or function has been implemented, launched, applied, or put into operation" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="400" y="110" width="360" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r1c4" value="The firm launched multiple AI products and established initial market coverage." style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="760" y="110" width="420" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="t1_r2c1" value="INVEST" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;fontStyle=1;align=center;verticalAlign=middle;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="20" y="200" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r2c2" value="Reports AI-related R&amp;D, capability building, procurement, or technical layout without clear realized deployment" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="140" y="200" width="260" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r2c3" value="Use when the sentence indicates active spending, research, technical layout, or development plans, but does not show realized deployment" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="400" y="200" width="360" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r2c4" value="The firm actively invested in AI computing capabilities, software stacks, and end-to-end solutions." style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="760" y="200" width="420" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="t1_r3c1" value="HYPE" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;fontStyle=1;align=center;verticalAlign=middle;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="20" y="290" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r3c2" value="Frames AI in a visionary, promotional, strategic, or future-oriented way" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="140" y="290" width="260" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r3c3" value="Use when the sentence emphasizes future opportunities, leadership claims, strategic slogans, or broad aspirations rather than concrete implementation" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="400" y="290" width="360" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r3c4" value="The firm aims to become a leading AI platform provider in its industry." style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="760" y="290" width="420" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="t1_r4c1" value="CONTEXT" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;fontStyle=1;align=center;verticalAlign=middle;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="20" y="380" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r4c2" value="Contains background, scope, policy, definitional, or weakly relevant AI mentions" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="140" y="380" width="260" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r4c3" value="Use when the sentence mainly provides background, policy context, business scope, or a weak candidate hit rather than an AI action by the firm" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="400" y="380" width="360" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r4c4" value="The business scope includes AI, VR, AR, consulting, and technology services." style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="760" y="380" width="420" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="t1_r5c1" value="NEGATIVE" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;fontStyle=1;align=center;verticalAlign=middle;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="20" y="470" width="120" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r5c2" value="Indicates blocked, delayed, reduced, or unsuccessful AI progress" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="140" y="470" width="260" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r5c3" value="Use when the sentence explicitly reports suspension, reduced investment, unmet validation, lack of sales, or other negative AI outcomes" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="400" y="470" width="360" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="t1_r5c4" value="The firm's AI chip products have not yet achieved large-scale sales." style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=middle;fontSize=11;spacing=6;" parent="1" vertex="1">
+          <mxGeometry x="760" y="470" width="420" height="90" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
