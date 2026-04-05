@@ -1,0 +1,75 @@
+{
+  "completed_at": "2026-03-27 22:54:22",
+  "status": "completed",
+  "run_dir": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322",
+  "pipeline": {
+    "primary_stage": "flash_primary",
+    "review_stage": "plus_review"
+  },
+  "metrics": {
+    "total_tasks": 172861,
+    "flash_success_records": 172861,
+    "flash_failed_records": 0,
+    "plus_review_candidates": 9395,
+    "plus_success_records": 9395,
+    "plus_failed_records": 0,
+    "final_success_records": 172861,
+    "final_pending_records": 0,
+    "final_failed_records": 0,
+    "provisional_final_records": 0
+  },
+  "flash_stage": {
+    "metrics": {
+      "total_tasks": 172861,
+      "completed_records": 172861,
+      "success_records": 172861,
+      "failed_records": 0,
+      "pending_records": 0,
+      "request_attempts": 208688,
+      "retryable_errors": 20021,
+      "retryable_error_rate": 0.0959,
+      "network_wait_events": 20021,
+      "avg_attempts_per_record": 1.2064,
+      "avg_network_retries_per_record": 0.1152,
+      "p95_latency_sec": 97.524,
+      "max_latency_sec": 239.731
+    },
+    "outputs": {
+      "result_csv": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322\\stages\\flash_primary\\results_qwen_3_5.csv",
+      "failed_csv": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322\\stages\\flash_primary\\failed_tasks_qwen_3_5.csv",
+      "retry_manifest_csv": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322\\stages\\flash_primary\\retry_manifest_qwen_3_5.csv"
+    },
+    "status": "completed"
+  },
+  "plus_stage": {
+    "metrics": {
+      "total_tasks": 9395,
+      "completed_records": 9395,
+      "success_records": 9395,
+      "failed_records": 0,
+      "pending_records": 0,
+      "request_attempts": 9492,
+      "retryable_errors": 97,
+      "retryable_error_rate": 0.0102,
+      "network_wait_events": 97,
+      "avg_attempts_per_record": 1.0103,
+      "avg_network_retries_per_record": 0.0103,
+      "p95_latency_sec": 13.146,
+      "max_latency_sec": 236.424
+    },
+    "outputs": {
+      "result_csv": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322\\stages\\plus_review\\results_qwen3_5_plus.csv",
+      "failed_csv": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322\\stages\\plus_review\\failed_tasks_qwen3_5_plus.csv",
+      "retry_manifest_csv": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322\\stages\\plus_review\\retry_manifest_qwen3_5_plus.csv"
+    },
+    "status": "completed"
+  },
+  "outputs": {
+    "result_csv": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322\\results_flash_plus_cascade.csv",
+    "failed_csv": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322\\failed_tasks_flash_plus_cascade.csv",
+    "retry_manifest_csv": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322\\retry_manifest_flash_plus_cascade.csv",
+    "plus_review_candidates_csv": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322\\plus_review_candidates.csv"
+  },
+  "resume_command": "python .\\run_qwen_v2_3_full.py --run-id run_v2_3_healwrap_main_20260322 --resume",
+  "rerun_failed_command": "python .\\run_qwen_v2_3_full.py --run-id run_v2_3_healwrap_main_20260322 --resume --rerun-failed"
+}

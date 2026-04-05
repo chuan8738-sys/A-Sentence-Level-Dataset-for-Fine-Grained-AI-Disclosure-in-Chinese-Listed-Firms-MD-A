@@ -1,0 +1,57 @@
+{
+  "source_file": "D:\\05-AI washing\\qwen_lable_20260321\\run_v2_3_healwrap_main_20260322\\results_flash_plus_cascade.csv",
+  "public_release_files": {
+    "sentence_labels_public_csv": "D:\\05-AI washing\\github_public_release_ai_disclosure_dataset_20260404_201855\\data\\sentence_labels_public.csv",
+    "firm_year_metrics_csv": "D:\\05-AI washing\\github_public_release_ai_disclosure_dataset_20260404_201855\\data\\firm_year_metrics.csv",
+    "year_level_action_shares_csv": "D:\\05-AI washing\\github_public_release_ai_disclosure_dataset_20260404_201855\\data\\year_level_action_shares.csv"
+  },
+  "rows": 172861,
+  "firms": 4695,
+  "firm_years": 22886,
+  "year_range": [
+    2001,
+    2024
+  ],
+  "public_columns": [
+    "stock_code",
+    "year",
+    "paragraph_id",
+    "sent_id",
+    "row_id",
+    "source_key",
+    "task_key",
+    "matched_keywords",
+    "matched_keyword_count",
+    "sentence_len",
+    "length_bucket",
+    "adaptive_context_mode",
+    "adaptive_context_reason",
+    "flash_label",
+    "flash_review",
+    "plus_label",
+    "plus_review",
+    "plus_review_requested",
+    "plus_review_reason",
+    "final_decision_source",
+    "final_label",
+    "final_review",
+    "final_is_provisional"
+  ],
+  "final_label_counts": {
+    "INVEST": 22707,
+    "HYPE": 37660,
+    "CONTEXT": 63649,
+    "REAL": 46075,
+    "NEGATIVE": 2770
+  },
+  "final_decision_source_counts": {
+    "flash_primary": 163466,
+    "plus_review": 9395
+  },
+  "adaptive_context_mode_counts": {
+    "none": 102629,
+    "next_only": 4070,
+    "prev_next": 56390,
+    "prev_only": 9772
+  }
+}

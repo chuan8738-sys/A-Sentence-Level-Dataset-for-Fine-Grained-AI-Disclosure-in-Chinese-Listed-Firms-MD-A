@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this dataset release if you use it. Update author and repository metadata before making the repository public."
+title: "AI Disclosure Sentence-Level Dataset for Chinese Listed Firms' MD&A"
+type: dataset
+version: "public-release-draft"
+date-released: 2026-04-04
+abstract: "A sentence-level derived dataset for fine-grained AI disclosure in the MD&A sections of Chinese listed firms, with firm-year aggregation tables and provenance-aware release files."
+license: "TO-BE-DECIDED"
+keywords:
+  - AI disclosure
+  - MD&A
+  - sentence-level dataset
+  - LLM-assisted annotation
+  - AI washing
